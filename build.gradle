@@ -1,0 +1,7 @@
+android { namespace 'com.lynxproject.app'
+ compileSdk 34
+ defaultConfig { applicationId "com.lynxproject.app"
+ minSdk 26
+ targetSdk 34
+ versionCode 1
+ versionName "1.0" } }
